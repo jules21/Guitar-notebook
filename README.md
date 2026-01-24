@@ -58,21 +58,21 @@ Guitar acoustic ifite imirya itandatu ibarwa duhereye hasi kumurya unanutse Ari 
 
 Amazina yayo ajyana n'imibare iyirange ndetse namanota ihagarariye
 
-![alt text](image.png)*Uhereye hasi umurya wambere ni mi Ariyo E uwakabiri ni B ariwo Si uwagatatu ni G ariwo sol uwakane ni D ariwo Re uwagatanu ni A ariyo La  uwanyuma ariwo wa gatandatu ni E nawo ariwo Mi*
+![alt text](images/image.png)*Uhereye hasi umurya wambere ni mi Ariyo E uwakabiri ni B ariwo Si uwagatatu ni G ariwo sol uwakane ni D ariwo Re uwagatanu ni A ariyo La  uwanyuma ariwo wa gatandatu ni E nawo ariwo Mi*
 
 Kano ni ingenzi kugafata
 ![alt text](<WhatsApp Image 2026-02-09 at 8.54.53 PM (1).jpeg>)*Aya ni amanota yibanze*
 
-![alt text](image-1.png)
+![alt text](images/image-1.png)
 
 
 > Munsobanurire ibyo navuze menye ko mwabyumvise
 
 
 ## Part 2: Continuity
-![alt text](image-3.png)*Reka tugaruke kuri iyi foto kugirango bigende neza turibanda kuri column yambere gusa C D E G A*
+![alt text](images/image-3.png)*Reka tugaruke kuri iyi foto kugirango bigende neza turibanda kuri column yambere gusa C D E G A*
 
-![alt text](image-4.png)
+![alt text](images/image-4.png)
 
 Ayo mafoto yombi ariho chords not notes 🎶
 > Chord na note bitandukaniye he? @all
@@ -82,7 +82,7 @@ Ayo mafoto yombi ariho chords not notes 🎶
 Question: @Jules Fabien niwowe udusobanurira chord ya D ugendeye kubyo navuze kuri chord ya C
 
 A:
-![alt text](image-5.png)*Nifashishoje iyo foto kumenya uko Ijwi rihinduka bitewe n'a flet ugezemo
+![alt text](images/image-5.png)*Nifashishoje iyo foto kumenya uko Ijwi rihinduka bitewe n'a flet ugezemo
 
  iyo ni note change rate*
  Uko bigenda bisimburana uko wimuye urutoki  
@@ -121,9 +121,9 @@ Kuko guitar icurangwa n'intoki z'ibiganza byombi ( L+R ) left and right
 Nk'uko twabivuze reka twige uko twakoresha intoki Ducuranga
 
 Biza kuvaho finger style cg uko intoki zihuzwa zigatanga umuziki unoze buri rwose ruri mu mwanya warwo
-![alt text](image-6.png)!*Dore nuko tubara intoki*
+![alt text](images/image-6.png)!*Dore nuko tubara intoki*
 
-![alt text](image-8.png)
+![alt text](images/image-8.png)
 
 
 
@@ -303,17 +303,17 @@ Diminished
 7->B
 ```
 ### part 5: Basic Chords
-![alt text](image-9.png)
-![alt text](image-10.png)
-![alt text](image-11.png)
-![alt text](image-12.png)
+![alt text](images/image-9.png)
+![alt text](images/image-10.png)
+![alt text](images/image-11.png)
+![alt text](images/image-12.png)
 
 
-![alt text](image-14.png)
-![alt text](image-15.png)
-![alt text](image-16.png)
-![alt text](image-17.png)
-![alt text](image-18.png)
+![alt text](images/image-14.png)
+![alt text](images/image-15.png)
+![alt text](images/image-16.png)
+![alt text](images/image-17.png)
+![alt text](images/image-18.png)
 
 
 Nashatse inota nifoto Yuko bifatwa
